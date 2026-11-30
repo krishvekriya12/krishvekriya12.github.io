@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-11-30T10:45:49.219Z",
+  "fetchedAt": "2026-11-30T14:07:18.070Z",
   "totalApps": 13,
-  "totalInstalls": 1647960,
+  "totalInstalls": 1647979,
   "myApps": [
     {
       "appId": "com.setubandhTech.cashflow",
@@ -197,7 +197,7 @@
       "icon": "https://play-lh.googleusercontent.com/JtpN1YkW3k3-ZEQ30Z6yNk8jQ2lwyJCeBrma_1piu_uJbXeqtwuWe2GjcBH85_S8JW0D5mQybynsCrgAHUvX",
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
-      "ratings": 2450,
+      "ratings": 2451,
       "installs": 151651,
       "installsText": "100,000+",
       "genre": "Productivity",
@@ -222,7 +222,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111110,
+      "installs": 111117,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -246,7 +246,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 280,
-      "installs": 57165,
+      "installs": 57177,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
