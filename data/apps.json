@@ -1,7 +1,7 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-01T21:42:39.545Z",
+  "fetchedAt": "2026-12-02T05:20:31.914Z",
   "totalApps": 13,
   "totalInstalls": 1648975,
   "myApps": [
@@ -62,12 +62,11 @@
       "installsText": "50+",
       "genre": "Tools",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/Ub_llcLkNMt9v7EeH4WttGiLrAdYm2hV_NBWnqjGCCOHLmp_d7Ayih9T_wYz-gMX6euKqsEHcjYPRgqj0D0BMkE",
-        "https://play-lh.googleusercontent.com/lqg9xiR75Anetp1bgyf9O7TqScZHM7XIfeGZgrk-Kd9P-_Lo8lop59b55zguOCxFOVLufwE2EVRig1fB9WrYyg",
-        "https://play-lh.googleusercontent.com/NY7kU8HE8QroOGtkzbvP6TGXhgfYLX3YtHMD9D8mTVMdUc7xFdENbhCtpmOZ0XPqKrz7_hYghj9moBVMXTb_TuE",
-        "https://play-lh.googleusercontent.com/vwwGtesUXm_H3W5GAq_dR-Ifn5AyjFqYUajxAzfTINZIfWCGLAZ48D-6RkMx3q8n-qwOZ079eWafozJfXuS_2Q",
-        "https://play-lh.googleusercontent.com/VVLgojh4lJHJaSKjXeHGNcZuClNHJlQttL-oZx7uyVORR5Q0AtO3qzqYfiKCbItG4zSuWNf4d-4Ypt7fxBAJ4w",
-        "https://play-lh.googleusercontent.com/25SQ1jrogdFNUz8bHhIPkROkMqBZRNONZzaeett3tIsxFZg0ZpKABsESZzRFoSrqIyuUXCERmvSAyCZGjdWJgw"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3SpRNl3pEny7SaqBkskWrbXzEKgwHI2kDVQBDKJMNUB_PLKOcqavR7TogswjsDSPT2FVH91jnj7O9Qgtu8pIvM0metzY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYjb0jPM4-3rlXUgxYVjxvuhDKzYa-W0cMAezcnhMqiPe-ec8hLwUgej5A39OVZ0OQM4RxEnrBK66l9Oq4py8yMoKiAEg8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY-QIqKP3jBy0XRSDFawcdWaqMZgcoXWcV7-HhZhRDBurkTqzPXd3VaSb3iX7503ybilLXTMnS8CjmEsHVSKij5EvflLZA2",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYqqJKfEmNMKG3xScT270vo6qIlpjyHAEuyu2Rq1E0JASWtTkio2SxZ0WyqNzwL6kdUszSsksrLAxt-wGwbsMNzQtZYOHmI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaUAfqoX0xkfD4gJoca3UsuukHk-izf5WMXIQ1maSH1jFAOBgAEFvuarHBhZP1oRw2LI7jRnt28XU8YunxCkcXR15GxwFQ"
       ],
       "released": "Oct 29, 2026",
       "updated": 1793293029000,
@@ -173,7 +172,7 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4458,
+      "ratings": 4463,
       "installs": 1281966,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
@@ -293,7 +292,7 @@
       "icon": "https://play-lh.googleusercontent.com/KxNwsIT_rdhcdSgeL4Y2MryhAPM3sKtx30ku1-npjmo44kCKM-5o2M8DV9DGEOSDRdI3wNEFeDwMz0bhGZV0yg",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 365,
+      "ratings": 364,
       "installs": 22399,
       "installsText": "10,000+",
       "genre": "Finance",
