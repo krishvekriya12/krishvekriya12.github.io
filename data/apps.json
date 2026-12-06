@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-05T12:21:25.546Z",
+  "fetchedAt": "2026-12-06T12:18:40.009Z",
   "totalApps": 13,
-  "totalInstalls": 1650821,
+  "totalInstalls": 1651618,
   "myApps": [
     {
       "appId": "com.setubandhTech.cashflow",
@@ -36,7 +36,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 81,
+      "installs": 94,
       "installsText": "50+",
       "genre": "Tools",
       "screenshots": [
@@ -58,7 +58,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nexaserve.checkinapps",
       "score": null,
       "ratings": null,
-      "installs": 73,
+      "installs": 74,
       "installsText": "50+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -103,7 +103,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 14,
+      "installs": 17,
       "installsText": "10+",
       "genre": "Entertainment",
       "screenshots": [
@@ -172,8 +172,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4490,
-      "installs": 1283303,
+      "ratings": 4500,
+      "installs": 1283809,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -197,7 +197,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2454,
-      "installs": 151788,
+      "installs": 151823,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -221,7 +221,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111175,
+      "installs": 111190,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -245,7 +245,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 279,
-      "installs": 57247,
+      "installs": 57268,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -293,7 +293,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
       "ratings": 367,
-      "installs": 22691,
+      "installs": 22894,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
