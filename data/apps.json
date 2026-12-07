@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-07T10:02:34.926Z",
+  "fetchedAt": "2026-12-07T13:56:27.637Z",
   "totalApps": 13,
-  "totalInstalls": 1652111,
+  "totalInstalls": 1652318,
   "myApps": [
     {
       "appId": "com.setubandhTech.cashflow",
@@ -36,8 +36,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 94,
-      "installsText": "50+",
+      "installs": 188,
+      "installsText": "100+",
       "genre": "Tools",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ3SpRNl3pEny7SaqBkskWrbXzEKgwHI2kDVQBDKJMNUB_PLKOcqavR7TogswjsDSPT2FVH91jnj7O9Qgtu8pIvM0metzY",
@@ -103,7 +103,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 17,
+      "installs": 20,
       "installsText": "10+",
       "genre": "Entertainment",
       "screenshots": [
@@ -196,7 +196,7 @@
       "icon": "https://play-lh.googleusercontent.com/JtpN1YkW3k3-ZEQ30Z6yNk8jQ2lwyJCeBrma_1piu_uJbXeqtwuWe2GjcBH85_S8JW0D5mQybynsCrgAHUvX",
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
-      "ratings": 2454,
+      "ratings": 2455,
       "installs": 151843,
       "installsText": "100,000+",
       "genre": "Productivity",
@@ -293,7 +293,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
       "ratings": 367,
-      "installs": 22894,
+      "installs": 23004,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
