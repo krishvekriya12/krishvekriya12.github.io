@@ -1,10 +1,32 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-08T08:58:25.817Z",
+  "fetchedAt": "2026-12-08T14:43:53.050Z",
   "totalApps": 13,
-  "totalInstalls": 1652834,
+  "totalInstalls": 1653307,
   "myApps": [
+    {
+      "appId": "com.setubandhTech.shaketorch",
+      "title": "Flash Alert: Call, SMS & Torch",
+      "summary": "Flash on call &amp; SMS, flashlight with shake, LED torch, SOS &amp; strobe light.",
+      "icon": "https://play-lh.googleusercontent.com/IaQYnW4d_GuYtdNd8voazNyl8w3dPPjadDUBY56Mq9WBZQiSEsCshevPuEKzJZOjJxb2WMaPLNRtIqhjgAXloQ",
+      "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
+      "score": null,
+      "ratings": null,
+      "installs": 258,
+      "installsText": "100+",
+      "genre": "Tools",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3SpRNl3pEny7SaqBkskWrbXzEKgwHI2kDVQBDKJMNUB_PLKOcqavR7TogswjsDSPT2FVH91jnj7O9Qgtu8pIvM0metzY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYjb0jPM4-3rlXUgxYVjxvuhDKzYa-W0cMAezcnhMqiPe-ec8hLwUgej5A39OVZ0OQM4RxEnrBK66l9Oq4py8yMoKiAEg8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY-QIqKP3jBy0XRSDFawcdWaqMZgcoXWcV7-HhZhRDBurkTqzPXd3VaSb3iX7503ybilLXTMnS8CjmEsHVSKij5EvflLZA2",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYqqJKfEmNMKG3xScT270vo6qIlpjyHAEuyu2Rq1E0JASWtTkio2SxZ0WyqNzwL6kdUszSsksrLAxt-wGwbsMNzQtZYOHmI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaUAfqoX0xkfD4gJoca3UsuukHk-izf5WMXIQ1maSH1jFAOBgAEFvuarHBhZP1oRw2LI7jRnt28XU8YunxCkcXR15GxwFQ"
+      ],
+      "released": "Oct 29, 2026",
+      "updated": 1796463106000,
+      "free": true
+    },
     {
       "appId": "com.setubandhTech.cashflow",
       "title": "Pursa: Budget Expense Tracker",
@@ -29,28 +51,6 @@
       "free": true
     },
     {
-      "appId": "com.setubandhTech.shaketorch",
-      "title": "Flash Alert: Call, SMS & Torch",
-      "summary": "Flash on call &amp; SMS, flashlight with shake, LED torch, SOS &amp; strobe light.",
-      "icon": "https://play-lh.googleusercontent.com/IaQYnW4d_GuYtdNd8voazNyl8w3dPPjadDUBY56Mq9WBZQiSEsCshevPuEKzJZOjJxb2WMaPLNRtIqhjgAXloQ",
-      "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
-      "score": null,
-      "ratings": null,
-      "installs": 188,
-      "installsText": "100+",
-      "genre": "Tools",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3SpRNl3pEny7SaqBkskWrbXzEKgwHI2kDVQBDKJMNUB_PLKOcqavR7TogswjsDSPT2FVH91jnj7O9Qgtu8pIvM0metzY",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYjb0jPM4-3rlXUgxYVjxvuhDKzYa-W0cMAezcnhMqiPe-ec8hLwUgej5A39OVZ0OQM4RxEnrBK66l9Oq4py8yMoKiAEg8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY-QIqKP3jBy0XRSDFawcdWaqMZgcoXWcV7-HhZhRDBurkTqzPXd3VaSb3iX7503ybilLXTMnS8CjmEsHVSKij5EvflLZA2",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYqqJKfEmNMKG3xScT270vo6qIlpjyHAEuyu2Rq1E0JASWtTkio2SxZ0WyqNzwL6kdUszSsksrLAxt-wGwbsMNzQtZYOHmI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaUAfqoX0xkfD4gJoca3UsuukHk-izf5WMXIQ1maSH1jFAOBgAEFvuarHBhZP1oRw2LI7jRnt28XU8YunxCkcXR15GxwFQ"
-      ],
-      "released": "Oct 29, 2026",
-      "updated": 1796463106000,
-      "free": true
-    },
-    {
       "appId": "com.nexaserve.checkinapps",
       "title": "SafeTap: Daily Safety Check-In",
       "summary": "Daily safety check-ins for people living alone, with missed check-in alerts.",
@@ -58,7 +58,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nexaserve.checkinapps",
       "score": null,
       "ratings": null,
-      "installs": 74,
+      "installs": 75,
       "installsText": "50+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -103,7 +103,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 20,
+      "installs": 21,
       "installsText": "10+",
       "genre": "Entertainment",
       "screenshots": [
@@ -172,8 +172,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4510,
-      "installs": 1284695,
+      "ratings": 4512,
+      "installs": 1285079,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -221,7 +221,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111220,
+      "installs": 111236,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -269,7 +269,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sharemylocation.printgpscoordinatesonimage",
       "score": null,
       "ratings": null,
-      "installs": 24211,
+      "installs": 24212,
       "installsText": "10,000+",
       "genre": "Tools",
       "screenshots": [
