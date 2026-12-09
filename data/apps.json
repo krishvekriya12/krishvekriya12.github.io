@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-08T14:43:53.050Z",
+  "fetchedAt": "2026-12-09T17:08:08.831Z",
   "totalApps": 13,
-  "totalInstalls": 1653307,
+  "totalInstalls": 1653498,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 258,
+      "installs": 333,
       "installsText": "100+",
       "genre": "Tools",
       "screenshots": [
@@ -24,7 +24,7 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphaUAfqoX0xkfD4gJoca3UsuukHk-izf5WMXIQ1maSH1jFAOBgAEFvuarHBhZP1oRw2LI7jRnt28XU8YunxCkcXR15GxwFQ"
       ],
       "released": "Oct 29, 2026",
-      "updated": 1796463106000,
+      "updated": 1796743790000,
       "free": true
     },
     {
@@ -103,7 +103,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 21,
+      "installs": 22,
       "installsText": "10+",
       "genre": "Entertainment",
       "screenshots": [
@@ -148,8 +148,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.udharsetu",
       "score": null,
       "ratings": null,
-      "installs": 7,
-      "installsText": "5+",
+      "installs": 10,
+      "installsText": "10+",
       "genre": "Business",
       "screenshots": [
         "https://play-lh.googleusercontent.com/nT72MxoAtrOisCPKiQJH9Z_p3LmIqsABxoRIxgjSv3JM-zQto996M28pgJAMAOhdxWsRyIaLF3dGRhawtgbdZAI",
@@ -172,7 +172,7 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4512,
+      "ratings": 4519,
       "installs": 1285079,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
@@ -196,8 +196,8 @@
       "icon": "https://play-lh.googleusercontent.com/JtpN1YkW3k3-ZEQ30Z6yNk8jQ2lwyJCeBrma_1piu_uJbXeqtwuWe2GjcBH85_S8JW0D5mQybynsCrgAHUvX",
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
-      "ratings": 2455,
-      "installs": 151861,
+      "ratings": 2456,
+      "installs": 151883,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -292,8 +292,8 @@
       "icon": "https://play-lh.googleusercontent.com/KxNwsIT_rdhcdSgeL4Y2MryhAPM3sKtx30ku1-npjmo44kCKM-5o2M8DV9DGEOSDRdI3wNEFeDwMz0bhGZV0yg",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 367,
-      "installs": 23004,
+      "ratings": 366,
+      "installs": 23094,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
