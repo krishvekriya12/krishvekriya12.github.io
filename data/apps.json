@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-09T17:08:08.831Z",
+  "fetchedAt": "2026-12-10T06:53:26.506Z",
   "totalApps": 13,
-  "totalInstalls": 1653498,
+  "totalInstalls": 1653952,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -35,7 +35,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.cashflow",
       "score": null,
       "ratings": null,
-      "installs": 191,
+      "installs": 192,
       "installsText": "100+",
       "genre": "Finance",
       "screenshots": [
@@ -80,7 +80,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.water_reminder",
       "score": null,
       "ratings": null,
-      "installs": 34,
+      "installs": 35,
       "installsText": "10+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -172,8 +172,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4519,
-      "installs": 1285079,
+      "ratings": 4523,
+      "installs": 1285410,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -197,7 +197,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2456,
-      "installs": 151883,
+      "installs": 151910,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -221,7 +221,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111236,
+      "installs": 111247,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -244,8 +244,8 @@
       "icon": "https://play-lh.googleusercontent.com/YJZg48cj3pU37-Vqu-Qtg3sCZVSaXB0ROHGv7YU4Vgue2cg2tubO22_EZ_St7CJs_xZflUeKkgs1jn9pFDWy",
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
-      "ratings": 279,
-      "installs": 57317,
+      "ratings": 278,
+      "installs": 57326,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -293,7 +293,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
       "ratings": 366,
-      "installs": 23094,
+      "installs": 23168,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
