@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-10T18:40:06.267Z",
+  "fetchedAt": "2026-12-11T09:14:43.297Z",
   "totalApps": 13,
-  "totalInstalls": 1653980,
+  "totalInstalls": 1655208,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -80,7 +80,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.water_reminder",
       "score": null,
       "ratings": null,
-      "installs": 35,
+      "installs": 37,
       "installsText": "10+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -172,8 +172,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4532,
-      "installs": 1285410,
+      "ratings": 4535,
+      "installs": 1286389,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -197,7 +197,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2456,
-      "installs": 151910,
+      "installs": 151968,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -221,7 +221,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111247,
+      "installs": 111285,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -245,7 +245,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 278,
-      "installs": 57326,
+      "installs": 57366,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -269,7 +269,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sharemylocation.printgpscoordinatesonimage",
       "score": null,
       "ratings": null,
-      "installs": 24212,
+      "installs": 24213,
       "installsText": "10,000+",
       "genre": "Tools",
       "screenshots": [
@@ -293,7 +293,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
       "ratings": 366,
-      "installs": 23168,
+      "installs": 23278,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
