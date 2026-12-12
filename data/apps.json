@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-11T19:55:37.906Z",
+  "fetchedAt": "2026-12-12T18:39:57.584Z",
   "totalApps": 13,
-  "totalInstalls": 1655212,
+  "totalInstalls": 1656206,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 364,
+      "installs": 367,
       "installsText": "100+",
       "genre": "Tools",
       "screenshots": [
@@ -24,7 +24,7 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphaUAfqoX0xkfD4gJoca3UsuukHk-izf5WMXIQ1maSH1jFAOBgAEFvuarHBhZP1oRw2LI7jRnt28XU8YunxCkcXR15GxwFQ"
       ],
       "released": "Oct 29, 2026",
-      "updated": 1796743790000,
+      "updated": 1797059447000,
       "free": true
     },
     {
@@ -73,6 +73,29 @@
       "free": true
     },
     {
+      "appId": "com.setubandhtech.pickuplineslovemessages",
+      "title": "Pickup Lines & Rizz Love Texts",
+      "summary": "1000+ pickup lines, rizz &amp; flirty texts for her &amp; him. Copy &amp; send in 1 tap",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY5WkBTXYXcg-Hjsx8thD_u09HjfYypeY6TSSLRKfN_d63_6DABi4x3fEgvKp6Lsg2XVMc0qXYJWraIpuBN_lccPRjW2JKy",
+      "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
+      "score": null,
+      "ratings": null,
+      "installs": 50,
+      "installsText": "50+",
+      "genre": "Entertainment",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ5nYDhbfJk2IQo9siTidIkcK_sgnCSS8B7hlseRe4CwFYOe8x9WoZmNyF_lKjaWmrTWpyaROxImofSX5aOnEVt0zBfASk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYMSyl7mlLpFlfZM1kYC7KhrUt5QEVv2_vEePwrDLhjiezlu-5tK0kiYk70OTNotfO6mQ0SSfhD3aYmOrTErr46vVJC",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaagjVhfXkb9RjuTNWdPBTSryfulkTU2lqM4gHWfviqPhz1reSLi7vIHsQpOcCbWCtH0n-yUX70XaAff9d8QnTMaZuMUl0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphamDVZZXebmaCXxWy1eVnkRXPL0RdhIIP9IJ-zWbeeY_Zom2Mk_J2jBOWSJYalK-q2mzvZ761qpVx7IP7MLA-tpZfJfYg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaM-R_eCCuqdh55QMnqzxg-FsEfyCIMJTBI85_G1XNygoqYj_OVOBexeJQ2PzVOIE2h0zDkd0mmmW_hOLpwngehKNCFjFZT",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY7wezalHCMINiA2BApblXJtbnBlutFFCF2t7qX7tnMCM26SVfsWLWT7l_2AfxUWbKlfYACtNCFG93YiGGUyBOwzuLjKAI"
+      ],
+      "released": "Nov 28, 2026",
+      "updated": 1795895531000,
+      "free": true
+    },
+    {
       "appId": "com.setubandhtech.water_reminder",
       "title": "Water Reminder & Drink Tracker",
       "summary": "Water intake tracker &amp; drink reminder. Log hydration &amp; reach your daily goal.",
@@ -80,7 +103,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.water_reminder",
       "score": null,
       "ratings": null,
-      "installs": 37,
+      "installs": 38,
       "installsText": "10+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -93,29 +116,6 @@
       ],
       "released": "Jul 21, 2026",
       "updated": 1784687432000,
-      "free": true
-    },
-    {
-      "appId": "com.setubandhtech.pickuplineslovemessages",
-      "title": "Pickup Lines & Rizz Love Texts",
-      "summary": "1000+ pickup lines, rizz &amp; flirty texts for her &amp; him. Copy &amp; send in 1 tap",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY5WkBTXYXcg-Hjsx8thD_u09HjfYypeY6TSSLRKfN_d63_6DABi4x3fEgvKp6Lsg2XVMc0qXYJWraIpuBN_lccPRjW2JKy",
-      "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
-      "score": null,
-      "ratings": null,
-      "installs": 23,
-      "installsText": "10+",
-      "genre": "Entertainment",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ5nYDhbfJk2IQo9siTidIkcK_sgnCSS8B7hlseRe4CwFYOe8x9WoZmNyF_lKjaWmrTWpyaROxImofSX5aOnEVt0zBfASk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYMSyl7mlLpFlfZM1kYC7KhrUt5QEVv2_vEePwrDLhjiezlu-5tK0kiYk70OTNotfO6mQ0SSfhD3aYmOrTErr46vVJC",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaagjVhfXkb9RjuTNWdPBTSryfulkTU2lqM4gHWfviqPhz1reSLi7vIHsQpOcCbWCtH0n-yUX70XaAff9d8QnTMaZuMUl0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphamDVZZXebmaCXxWy1eVnkRXPL0RdhIIP9IJ-zWbeeY_Zom2Mk_J2jBOWSJYalK-q2mzvZ761qpVx7IP7MLA-tpZfJfYg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaM-R_eCCuqdh55QMnqzxg-FsEfyCIMJTBI85_G1XNygoqYj_OVOBexeJQ2PzVOIE2h0zDkd0mmmW_hOLpwngehKNCFjFZT",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY7wezalHCMINiA2BApblXJtbnBlutFFCF2t7qX7tnMCM26SVfsWLWT7l_2AfxUWbKlfYACtNCFG93YiGGUyBOwzuLjKAI"
-      ],
-      "released": "Nov 28, 2026",
-      "updated": 1795895531000,
       "free": true
     },
     {
@@ -172,8 +172,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4535,
-      "installs": 1286389,
+      "ratings": 4541,
+      "installs": 1287174,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -197,7 +197,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2456,
-      "installs": 151968,
+      "installs": 152023,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -221,7 +221,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111285,
+      "installs": 111322,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -245,7 +245,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 278,
-      "installs": 57366,
+      "installs": 57392,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -269,7 +269,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sharemylocation.printgpscoordinatesonimage",
       "score": null,
       "ratings": null,
-      "installs": 24213,
+      "installs": 24215,
       "installsText": "10,000+",
       "genre": "Tools",
       "screenshots": [
@@ -292,8 +292,8 @@
       "icon": "https://play-lh.googleusercontent.com/KxNwsIT_rdhcdSgeL4Y2MryhAPM3sKtx30ku1-npjmo44kCKM-5o2M8DV9DGEOSDRdI3wNEFeDwMz0bhGZV0yg",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 366,
-      "installs": 23278,
+      "ratings": 364,
+      "installs": 23336,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
