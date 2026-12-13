@@ -1,19 +1,19 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-12T18:39:57.584Z",
+  "fetchedAt": "2026-12-13T18:08:17.964Z",
   "totalApps": 13,
-  "totalInstalls": 1656206,
+  "totalInstalls": 1656932,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
       "title": "Flash Alert: Call, SMS & Torch",
-      "summary": "Flash on call &amp; SMS, flashlight with shake, LED torch, SOS &amp; strobe light.",
+      "summary": "Flash notification on call &amp; SMS, LED flash alert, shake flashlight &amp; SOS.",
       "icon": "https://play-lh.googleusercontent.com/IaQYnW4d_GuYtdNd8voazNyl8w3dPPjadDUBY56Mq9WBZQiSEsCshevPuEKzJZOjJxb2WMaPLNRtIqhjgAXloQ",
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 367,
+      "installs": 374,
       "installsText": "100+",
       "genre": "Tools",
       "screenshots": [
@@ -80,7 +80,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 50,
+      "installs": 51,
       "installsText": "50+",
       "genre": "Entertainment",
       "screenshots": [
@@ -103,7 +103,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.water_reminder",
       "score": null,
       "ratings": null,
-      "installs": 38,
+      "installs": 39,
       "installsText": "10+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -172,8 +172,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4541,
-      "installs": 1287174,
+      "ratings": 4543,
+      "installs": 1287809,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -245,7 +245,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 278,
-      "installs": 57392,
+      "installs": 57427,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -269,7 +269,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sharemylocation.printgpscoordinatesonimage",
       "score": null,
       "ratings": null,
-      "installs": 24215,
+      "installs": 24216,
       "installsText": "10,000+",
       "genre": "Tools",
       "screenshots": [
@@ -292,8 +292,8 @@
       "icon": "https://play-lh.googleusercontent.com/KxNwsIT_rdhcdSgeL4Y2MryhAPM3sKtx30ku1-npjmo44kCKM-5o2M8DV9DGEOSDRdI3wNEFeDwMz0bhGZV0yg",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 364,
-      "installs": 23336,
+      "ratings": 367,
+      "installs": 23382,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
