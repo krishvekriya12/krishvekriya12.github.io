@@ -1,30 +1,31 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-14T19:48:17.208Z",
+  "fetchedAt": "2026-12-15T23:33:25.710Z",
   "totalApps": 13,
-  "totalInstalls": 1657610,
+  "totalInstalls": 1658420,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
-      "title": "Flash Alert: Call, SMS & Torch",
-      "summary": "Flash notification on call &amp; SMS, LED flash alert, shake flashlight &amp; SOS.",
+      "title": "Flash Alert: Call & Flashlight",
+      "summary": "Flash on call &amp; SMS, flash notification for all apps, shake flashlight &amp; SOS.",
       "icon": "https://play-lh.googleusercontent.com/IaQYnW4d_GuYtdNd8voazNyl8w3dPPjadDUBY56Mq9WBZQiSEsCshevPuEKzJZOjJxb2WMaPLNRtIqhjgAXloQ",
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 383,
+      "installs": 389,
       "installsText": "100+",
       "genre": "Tools",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3SpRNl3pEny7SaqBkskWrbXzEKgwHI2kDVQBDKJMNUB_PLKOcqavR7TogswjsDSPT2FVH91jnj7O9Qgtu8pIvM0metzY",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYjb0jPM4-3rlXUgxYVjxvuhDKzYa-W0cMAezcnhMqiPe-ec8hLwUgej5A39OVZ0OQM4RxEnrBK66l9Oq4py8yMoKiAEg8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY-QIqKP3jBy0XRSDFawcdWaqMZgcoXWcV7-HhZhRDBurkTqzPXd3VaSb3iX7503ybilLXTMnS8CjmEsHVSKij5EvflLZA2",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYqqJKfEmNMKG3xScT270vo6qIlpjyHAEuyu2Rq1E0JASWtTkio2SxZ0WyqNzwL6kdUszSsksrLAxt-wGwbsMNzQtZYOHmI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaUAfqoX0xkfD4gJoca3UsuukHk-izf5WMXIQ1maSH1jFAOBgAEFvuarHBhZP1oRw2LI7jRnt28XU8YunxCkcXR15GxwFQ"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY9R4jPCTVaYEanm7qQnvThA0SUfoQiVr-jCCJ5rg__ycFvupYXI_s1Zs5Wbj4OLpQvwdI7vGeCPTEaQpxAKvwxgCRNPw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbgPg96LjHeoE_y9iyJ431V45A6B_p80xbJBa8w7qeWCZ43agtpqYYFOhyd63okD0guuOeiMBE2StsR0ZQ2WJZVdHjtvwEV",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbpejJE4ZvSuqaMvJn5kCor_lWbKzQXPVXGnACYRFJSpym2KddOV_1YfEKO6s1I6TtTm914B_fqBM2lBwGE6dT7-13HVfXl",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaOIeRfhXLENgL7qYfmcSZZQWl71C3yOw1whQNY7LghcTtTfApjXd0ublx2VyAeFENKE6hJl8Vh4wN-vBT8rr4yiLYyPfs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbWaZHfaVMvUekwlcbcRGx_rxXZr0w8QSq73_I3arBH7X2ur0oHGfDxqZBp89CAfElqJhs1gD-k3Ct0H4hAW38a3IT1xA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbXmQd314vOUY6uCiSytx2r7Jz5I3oWh0Z1xyzC86DxpJb5NaWSWhHuWE7KNfnguYUB3hHjniL5vL6FU2kF8Hl8W_DbMzSY"
       ],
       "released": "Oct 29, 2026",
-      "updated": 1797059447000,
+      "updated": 1797218216000,
       "free": true
     },
     {
@@ -172,8 +173,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4545,
-      "installs": 1288323,
+      "ratings": 4549,
+      "installs": 1289127,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
