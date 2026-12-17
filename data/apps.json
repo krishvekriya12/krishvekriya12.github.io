@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-16T14:41:10.360Z",
+  "fetchedAt": "2026-12-17T02:28:30.119Z",
   "totalApps": 13,
-  "totalInstalls": 1658589,
+  "totalInstalls": 1658614,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 389,
+      "installs": 409,
       "installsText": "100+",
       "genre": "Tools",
       "screenshots": [
@@ -25,7 +25,7 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbXmQd314vOUY6uCiSytx2r7Jz5I3oWh0Z1xyzC86DxpJb5NaWSWhHuWE7KNfnguYUB3hHjniL5vL6FU2kF8Hl8W_DbMzSY"
       ],
       "released": "Oct 29, 2026",
-      "updated": 1797218216000,
+      "updated": 1797434904000,
       "free": true
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 54,
+      "installs": 59,
       "installsText": "50+",
       "genre": "Entertainment",
       "screenshots": [
@@ -93,7 +93,7 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphY7wezalHCMINiA2BApblXJtbnBlutFFCF2t7qX7tnMCM26SVfsWLWT7l_2AfxUWbKlfYACtNCFG93YiGGUyBOwzuLjKAI"
       ],
       "released": "Nov 28, 2026",
-      "updated": 1795895531000,
+      "updated": 1797438731000,
       "free": true
     },
     {
@@ -173,7 +173,7 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4551,
+      "ratings": 4553,
       "installs": 1289127,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
@@ -288,22 +288,22 @@
     },
     {
       "appId": "com.cardswallet.nfcreader",
-      "title": "Card Wallet: NFC Card Holder",
-      "summary": "Organize credit, debit &amp; loyalty cards with NFC card reader &amp; secure lock.",
-      "icon": "https://play-lh.googleusercontent.com/KxNwsIT_rdhcdSgeL4Y2MryhAPM3sKtx30ku1-npjmo44kCKM-5o2M8DV9DGEOSDRdI3wNEFeDwMz0bhGZV0yg",
+      "title": "Card Wallet: Scan & NFC Reader",
+      "summary": "Secure card holder for credit, debit, loyalty &amp; gift cards. Add by scan or NFC.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphawTX7gcP6DTB9o1MS4u5BnKnh1xPQHmzjtIsILEaWhHV813AhwKHaA0o9D6Md_J5BPW65sIB5M2xFZCs958lljMo-wXQ",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 368,
+      "ratings": 369,
       "installs": 23554,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/SNZgg55m905dOU1GnTRpuDg5iWOsmLYfoWTLAqMiMzDEWuXVf00CX9qD4POZ9dIJKPF0ia2XvwVeiP_z1oMjKQ",
-        "https://play-lh.googleusercontent.com/6wDEa7gme10d9kIl9CwwdTzY2QDn6vC5TiNW7yw2eqNY2P0w0px8gqr1ZW-svddMvkibzbF0z88G_jbhCmi6Qw",
-        "https://play-lh.googleusercontent.com/7Uj4_ER0Vy0Z-MJzTTaZtTKc1prXrt38K3_1hqPq_c5boRw0VxfC3M1xPnFmHGy3rjDw704HDWxDNlMJQNnj7A",
-        "https://play-lh.googleusercontent.com/2pVjhW4mdIMzkVtvnZsmOW_ftjrfc7cWKSWTYZVYgJxdq0VBUC-o6wFLM7Hk1bWJ2N48L0N6SnZtVdIiWfFc",
-        "https://play-lh.googleusercontent.com/gBCti3A8R2FbJ9f6kHitT-vFrLYvnxZdpWa3DTVDK3Pmr8duWusf1QgAzYOHMo5mkWESbAEWftHHHVQnawHngQ",
-        "https://play-lh.googleusercontent.com/J72QgCb_ruGLB5d2L64IoIjg6xX5Uajd1-eahxW2XzHTbeaAsANidMDOY--3aK4Mq73uIzyqKrp7biA_9JWeqw"
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha3d5kXhNfr-A3ISlhNW4wq4-Xx_KIFz_B6saNZJaJ8DVVJatRbkGdzBjF4ND_8G3eGJHinj0C0Huri5UkcYmUMT3j14P8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbO-q9U3vMlo45fKT6DRFZ-gLfvswQmdaAADhwOuqeUmxx0MMViUBa9eCuSNrzRJT-mO4b1l18P7Rx4ZpPVqqU2nTbfGGOo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtfHf1DxY5Bifo_3vZ5p6VkNfwvHQAfEEfCS0P403nPqURfdwOOw5Ejl8f5FjNGNL0XEGtKKMSkaiik71zLF4nDRldXJ_s",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY9r8wvfyeZyCoahzp3BcQSzkYWnMTqfV8j3VlH75jz00xJhQHv0phbS6qrY3cP0BWHEKZoa2ms-io8p-m6R2Yn0MsYze0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpham82jAcneNIJA1dE9Ys8XJDQg914py5UowN7p1SsZwrcmqwx5MXCRMF99vL3F1QWgRGBXRHIyB_0M5Rp9O_dIHjGxEzipm",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtsCez_DUfVZ57M0OWF_cRYSmoHHCvqn2zpEAgtfrGU42altSHQZ9UkfWydrMJXWgEVjyE5p_8PSBzZGHI-_ii4GEkpSM"
       ],
       "released": "Apr 21, 2025",
       "updated": 1789477941000,
