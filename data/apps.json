@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-18T09:55:08.764Z",
+  "fetchedAt": "2026-12-19T05:10:17.881Z",
   "totalApps": 13,
-  "totalInstalls": 1659699,
+  "totalInstalls": 1660371,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 510,
+      "installs": 511,
       "installsText": "500+",
       "genre": "Tools",
       "screenshots": [
@@ -52,6 +52,29 @@
       "free": true
     },
     {
+      "appId": "com.setubandhtech.pickuplineslovemessages",
+      "title": "Pickup Lines & Rizz Love Texts",
+      "summary": "1000+ pickup lines, rizz &amp; flirty texts for her &amp; him. Copy &amp; send in 1 tap",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY5WkBTXYXcg-Hjsx8thD_u09HjfYypeY6TSSLRKfN_d63_6DABi4x3fEgvKp6Lsg2XVMc0qXYJWraIpuBN_lccPRjW2JKy",
+      "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
+      "score": null,
+      "ratings": null,
+      "installs": 79,
+      "installsText": "50+",
+      "genre": "Entertainment",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ5nYDhbfJk2IQo9siTidIkcK_sgnCSS8B7hlseRe4CwFYOe8x9WoZmNyF_lKjaWmrTWpyaROxImofSX5aOnEVt0zBfASk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYMSyl7mlLpFlfZM1kYC7KhrUt5QEVv2_vEePwrDLhjiezlu-5tK0kiYk70OTNotfO6mQ0SSfhD3aYmOrTErr46vVJC",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaagjVhfXkb9RjuTNWdPBTSryfulkTU2lqM4gHWfviqPhz1reSLi7vIHsQpOcCbWCtH0n-yUX70XaAff9d8QnTMaZuMUl0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphamDVZZXebmaCXxWy1eVnkRXPL0RdhIIP9IJ-zWbeeY_Zom2Mk_J2jBOWSJYalK-q2mzvZ761qpVx7IP7MLA-tpZfJfYg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaM-R_eCCuqdh55QMnqzxg-FsEfyCIMJTBI85_G1XNygoqYj_OVOBexeJQ2PzVOIE2h0zDkd0mmmW_hOLpwngehKNCFjFZT",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY7wezalHCMINiA2BApblXJtbnBlutFFCF2t7qX7tnMCM26SVfsWLWT7l_2AfxUWbKlfYACtNCFG93YiGGUyBOwzuLjKAI"
+      ],
+      "released": "Nov 28, 2026",
+      "updated": 1797438731000,
+      "free": true
+    },
+    {
       "appId": "com.nexaserve.checkinapps",
       "title": "SafeTap: Daily Safety Check-In",
       "summary": "Daily safety check-ins for people living alone, with missed check-in alerts.",
@@ -71,29 +94,6 @@
       ],
       "released": "Apr 13, 2026",
       "updated": 1795058091000,
-      "free": true
-    },
-    {
-      "appId": "com.setubandhtech.pickuplineslovemessages",
-      "title": "Pickup Lines & Rizz Love Texts",
-      "summary": "1000+ pickup lines, rizz &amp; flirty texts for her &amp; him. Copy &amp; send in 1 tap",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY5WkBTXYXcg-Hjsx8thD_u09HjfYypeY6TSSLRKfN_d63_6DABi4x3fEgvKp6Lsg2XVMc0qXYJWraIpuBN_lccPRjW2JKy",
-      "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
-      "score": null,
-      "ratings": null,
-      "installs": 64,
-      "installsText": "50+",
-      "genre": "Entertainment",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ5nYDhbfJk2IQo9siTidIkcK_sgnCSS8B7hlseRe4CwFYOe8x9WoZmNyF_lKjaWmrTWpyaROxImofSX5aOnEVt0zBfASk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYMSyl7mlLpFlfZM1kYC7KhrUt5QEVv2_vEePwrDLhjiezlu-5tK0kiYk70OTNotfO6mQ0SSfhD3aYmOrTErr46vVJC",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaagjVhfXkb9RjuTNWdPBTSryfulkTU2lqM4gHWfviqPhz1reSLi7vIHsQpOcCbWCtH0n-yUX70XaAff9d8QnTMaZuMUl0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphamDVZZXebmaCXxWy1eVnkRXPL0RdhIIP9IJ-zWbeeY_Zom2Mk_J2jBOWSJYalK-q2mzvZ761qpVx7IP7MLA-tpZfJfYg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaM-R_eCCuqdh55QMnqzxg-FsEfyCIMJTBI85_G1XNygoqYj_OVOBexeJQ2PzVOIE2h0zDkd0mmmW_hOLpwngehKNCFjFZT",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY7wezalHCMINiA2BApblXJtbnBlutFFCF2t7qX7tnMCM26SVfsWLWT7l_2AfxUWbKlfYACtNCFG93YiGGUyBOwzuLjKAI"
-      ],
-      "released": "Nov 28, 2026",
-      "updated": 1797438731000,
       "free": true
     },
     {
@@ -120,6 +120,29 @@
       "free": true
     },
     {
+      "appId": "com.setubandhTech.udharsetu",
+      "title": "Udhar Setu: Udhar Bahi Khata",
+      "summary": "Shop udhar &amp; cash ledger in Gujarati, Hindi, English. Data stays on your phone.",
+      "icon": "https://play-lh.googleusercontent.com/X6A5qBD4lLGN0o6OsN-pcu235jy3vkyWUCIsQluKHsH1cMpHsArE0cKlYy5KXrZLF7rqXQOnBXY21wvgOxnscZA",
+      "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.udharsetu",
+      "score": null,
+      "ratings": null,
+      "installs": 12,
+      "installsText": "10+",
+      "genre": "Business",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/nT72MxoAtrOisCPKiQJH9Z_p3LmIqsABxoRIxgjSv3JM-zQto996M28pgJAMAOhdxWsRyIaLF3dGRhawtgbdZAI",
+        "https://play-lh.googleusercontent.com/-4U0VME3wZkuAQPeQdWRhA8JCq9zVDTCyG-eFlL4wAd1LhI5bDNHuXNk6_Z7XC-QX6tJBi4HQMxjdQXfhtCK",
+        "https://play-lh.googleusercontent.com/QdECl3aYmNjJ69NA4CeNGuBbm4nMWUhjpkaPiJvffWtO7-EgWDoGpNPtSQweG3jkkDD6dTBe7e2K3lBUjKu9-w",
+        "https://play-lh.googleusercontent.com/kCZcYa8gRhEWtMMqWen3l5tCkqF8sYWntTU1OSjeBCAAXiZQzaNhwlTBVDQ8fqpmxl6RMgbI8BFcjVRFwW1_",
+        "https://play-lh.googleusercontent.com/Z1ILfBobB5bOBx1WuAvR_xIIckh3sX3LVksJuJsQdRi99DtnJSNelBcydDMLsVQUz860GxrwPYBc9GW3Mqk5",
+        "https://play-lh.googleusercontent.com/IgGh39cF6EqAcsWMA9gr6K7Bdt-mWsRFKy_7EPJWJmohwrpYVz-SrK5AdURwZKCThriBxQFlNdKjs-7gsgDD"
+      ],
+      "released": "Nov 13, 2026",
+      "updated": 1795017299000,
+      "free": true
+    },
+    {
       "appId": "com.setubandhTech.tip_split",
       "title": "Tip Calculator & Bill Splitter",
       "summary": "Split bills &amp; calculate tips with friends. See exactly what each person owes.",
@@ -140,29 +163,6 @@
       "released": "Jul 24, 2026",
       "updated": 1785257054000,
       "free": true
-    },
-    {
-      "appId": "com.setubandhTech.udharsetu",
-      "title": "Udhar Setu: Udhar Bahi Khata",
-      "summary": "Shop udhar &amp; cash ledger in Gujarati, Hindi, English. Data stays on your phone.",
-      "icon": "https://play-lh.googleusercontent.com/X6A5qBD4lLGN0o6OsN-pcu235jy3vkyWUCIsQluKHsH1cMpHsArE0cKlYy5KXrZLF7rqXQOnBXY21wvgOxnscZA",
-      "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.udharsetu",
-      "score": null,
-      "ratings": null,
-      "installs": 11,
-      "installsText": "10+",
-      "genre": "Business",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/nT72MxoAtrOisCPKiQJH9Z_p3LmIqsABxoRIxgjSv3JM-zQto996M28pgJAMAOhdxWsRyIaLF3dGRhawtgbdZAI",
-        "https://play-lh.googleusercontent.com/-4U0VME3wZkuAQPeQdWRhA8JCq9zVDTCyG-eFlL4wAd1LhI5bDNHuXNk6_Z7XC-QX6tJBi4HQMxjdQXfhtCK",
-        "https://play-lh.googleusercontent.com/QdECl3aYmNjJ69NA4CeNGuBbm4nMWUhjpkaPiJvffWtO7-EgWDoGpNPtSQweG3jkkDD6dTBe7e2K3lBUjKu9-w",
-        "https://play-lh.googleusercontent.com/kCZcYa8gRhEWtMMqWen3l5tCkqF8sYWntTU1OSjeBCAAXiZQzaNhwlTBVDQ8fqpmxl6RMgbI8BFcjVRFwW1_",
-        "https://play-lh.googleusercontent.com/Z1ILfBobB5bOBx1WuAvR_xIIckh3sX3LVksJuJsQdRi99DtnJSNelBcydDMLsVQUz860GxrwPYBc9GW3Mqk5",
-        "https://play-lh.googleusercontent.com/IgGh39cF6EqAcsWMA9gr6K7Bdt-mWsRFKy_7EPJWJmohwrpYVz-SrK5AdURwZKCThriBxQFlNdKjs-7gsgDD"
-      ],
-      "released": "Nov 13, 2026",
-      "updated": 1795017299000,
-      "free": true
     }
   ],
   "workApps": [
@@ -173,8 +173,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4569,
-      "installs": 1290035,
+      "ratings": 4579,
+      "installs": 1290523,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -198,7 +198,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2456,
-      "installs": 152132,
+      "installs": 152186,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -222,7 +222,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111366,
+      "installs": 111375,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -246,7 +246,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 279,
-      "installs": 57488,
+      "installs": 57515,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -293,8 +293,8 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphawTX7gcP6DTB9o1MS4u5BnKnh1xPQHmzjtIsILEaWhHV813AhwKHaA0o9D6Md_J5BPW65sIB5M2xFZCs958lljMo-wXQ",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 370,
-      "installs": 23554,
+      "ratings": 362,
+      "installs": 23631,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
