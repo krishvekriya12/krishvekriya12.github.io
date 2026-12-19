@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-19T05:10:17.881Z",
+  "fetchedAt": "2026-12-19T09:29:45.772Z",
   "totalApps": 13,
-  "totalInstalls": 1660371,
+  "totalInstalls": 1660375,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 511,
+      "installs": 515,
       "installsText": "500+",
       "genre": "Tools",
       "screenshots": [
@@ -173,7 +173,7 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4579,
+      "ratings": 4584,
       "installs": 1290523,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
