@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-21T10:58:15.374Z",
+  "fetchedAt": "2026-12-22T04:02:27.060Z",
   "totalApps": 13,
-  "totalInstalls": 1661510,
+  "totalInstalls": 1661946,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 528,
+      "installs": 529,
       "installsText": "500+",
       "genre": "Tools",
       "screenshots": [
@@ -59,7 +59,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 82,
+      "installs": 86,
       "installsText": "50+",
       "genre": "Entertainment",
       "screenshots": [
@@ -82,7 +82,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nexaserve.checkinapps",
       "score": null,
       "ratings": null,
-      "installs": 77,
+      "installs": 78,
       "installsText": "50+",
       "genre": "Health & Fitness",
       "screenshots": [
@@ -146,7 +146,7 @@
       "appId": "com.setubandhTech.tip_split",
       "title": "Tip Calculator & Bill Splitter",
       "summary": "Split bills &amp; calculate tips with friends. See exactly what each person owes.",
-      "icon": "https://play-lh.googleusercontent.com/Xv490obWEgOt8fRHdDTR-TeSBTyhqVECQ6FJytWkHS_90dlxNo57vDvgABHxEeRGFZ-4yfqhU_r-zt6VLvh8",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZBhvqGN3xMLSfshygIN7rnEZIRW7mI9ReHwtM_BzmqGt7zyPVYT92vSW0lQDt6n54ueBQGU8P4Q1sAzi3KjujvKJcuWQ",
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.tip_split",
       "score": null,
       "ratings": null,
@@ -154,14 +154,15 @@
       "installsText": "10+",
       "genre": "Finance",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/aly-UVZbET6w97sa6HI900FPJdsPz9k2wwIxy1WBA-nZ5GbtGvPVN7C4Kcfb-2CxqRg7f8xEW0SngIseG9hL0g0",
-        "https://play-lh.googleusercontent.com/u7ydRQuUxiyrc9sj0fcyJc1ZU0eXqqcJDNDR0NuThH6C4k9bGf5XoGRXV6s2n_6nsqPcIqKQieLzEJrvCFgnNA",
-        "https://play-lh.googleusercontent.com/eMLtI76DNIIUhVrapGI_EV7Tj3YZWYcl9rSiwJHsVNlasTTeI0nDnepluaeW5zsW_HA76A9CW9m_yJcJNuwJ5Q",
-        "https://play-lh.googleusercontent.com/giRx4C6SpgV_ksshEcF_hwx-LPVJejuVxnL8zkWFGraYcgMwBX6yVvSLhWKg5SPYyM8SkSqcuvPThogwzsAL",
-        "https://play-lh.googleusercontent.com/CX0bM7UHbFhwTWTW0xRqRpbVSvhwGcRJz_V5zO33BH0_y8-tdBNx02SUndEF6t5YTEcIh4DwCA03CBTRP8Lmqg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbp9D5wyopUcYEzYIH-QLBDY5JswvoBiyYUvvrlsAitaYMCI5OSZ6KIOM9ItQk-qqpuWZTizLSD06EbLENGiJCrPfbjg0I",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZo_9-reII1vMjzdfvSONeYIJUb1GvMfivV5hnAVbBEC19aBiMefn8_jHQmaOSne_d73VSc8ImsERe57UMjh1pzdJpe468",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZdSnAEe1YIwEPj00h65UiO-FONb3Qqxg9BG9Cnfb8V7h5pWY1Ow9pqoX8Ixej0cDBlyCQm6GfUYWE0kMFKat4MyRRNhd8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3gkI0SIi01ZYsIinHJzO50QNNfOyB4HKolb8kRVOMBGAQ9iLWuvaw0q4-BKdSYKEo0TnFb1V5T7qEbJbYlj_sLOfx1g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZmp9HmEYeg9Pcf8NPUERC2gVpWnrqCtG4_T8wzE-o3_BqtU4pkpKDd2eH18CpIIyY0LY1X7XseFtqTqNAKXeZVlFVwRw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha4Xc_Sa41MU-CFpL5qT57fJv7F_sLY2r-2Mn6XXleqUCqWrKIq0KctqP26ctpntwvTamd_oJTTzvXj5dY0Sbac4gjV-CA"
       ],
       "released": "Jul 24, 2026",
-      "updated": 1785257054000,
+      "updated": 1797869817000,
       "free": true
     }
   ],
@@ -173,8 +174,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4604,
-      "installs": 1291467,
+      "ratings": 4607,
+      "installs": 1291839,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -198,7 +199,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2456,
-      "installs": 152235,
+      "installs": 152250,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -222,7 +223,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 419,
-      "installs": 111392,
+      "installs": 111401,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -246,7 +247,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 278,
-      "installs": 57532,
+      "installs": 57565,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -293,8 +294,8 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphawTX7gcP6DTB9o1MS4u5BnKnh1xPQHmzjtIsILEaWhHV813AhwKHaA0o9D6Md_J5BPW65sIB5M2xFZCs958lljMo-wXQ",
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
-      "ratings": 363,
-      "installs": 23720,
+      "ratings": 364,
+      "installs": 23721,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
