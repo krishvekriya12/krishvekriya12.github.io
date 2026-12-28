@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-27T10:35:34.457Z",
+  "fetchedAt": "2026-12-28T03:44:45.799Z",
   "totalApps": 13,
-  "totalInstalls": 1665068,
+  "totalInstalls": 1665647,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -13,7 +13,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 601,
+      "installs": 615,
       "installsText": "500+",
       "genre": "Tools",
       "screenshots": [
@@ -175,7 +175,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
       "ratings": 4631,
-      "installs": 1294381,
+      "installs": 1294843,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -199,7 +199,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2456,
-      "installs": 152344,
+      "installs": 152385,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -223,7 +223,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111448,
+      "installs": 111459,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -247,7 +247,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 280,
-      "installs": 57656,
+      "installs": 57672,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -271,7 +271,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sharemylocation.printgpscoordinatesonimage",
       "score": null,
       "ratings": null,
-      "installs": 24227,
+      "installs": 24228,
       "installsText": "10,000+",
       "genre": "Tools",
       "screenshots": [
@@ -295,7 +295,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cardswallet.nfcreader",
       "score": 4.8,
       "ratings": 363,
-      "installs": 23972,
+      "installs": 24006,
       "installsText": "10,000+",
       "genre": "Finance",
       "screenshots": [
