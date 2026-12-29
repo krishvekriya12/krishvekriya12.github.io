@@ -1,9 +1,9 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-29T02:34:56.920Z",
+  "fetchedAt": "2026-12-29T11:25:19.507Z",
   "totalApps": 13,
-  "totalInstalls": 1666157,
+  "totalInstalls": 1666158,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
@@ -59,8 +59,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.setubandhtech.pickuplineslovemessages",
       "score": null,
       "ratings": null,
-      "installs": 99,
-      "installsText": "50+",
+      "installs": 100,
+      "installsText": "100+",
       "genre": "Entertainment",
       "screenshots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ5nYDhbfJk2IQo9siTidIkcK_sgnCSS8B7hlseRe4CwFYOe8x9WoZmNyF_lKjaWmrTWpyaROxImofSX5aOnEVt0zBfASk",
@@ -174,7 +174,7 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4640,
+      "ratings": 4645,
       "installs": 1295264,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
