@@ -1,31 +1,31 @@
 {
   "developer": "Setubandh Tech",
   "devUrl": "https://play.google.com/store/apps/dev?id=7084161944711464301",
-  "fetchedAt": "2026-12-29T11:25:19.507Z",
+  "fetchedAt": "2026-12-30T04:20:27.588Z",
   "totalApps": 13,
-  "totalInstalls": 1666158,
+  "totalInstalls": 1666589,
   "myApps": [
     {
       "appId": "com.setubandhTech.shaketorch",
       "title": "Flash Alert: Call & Flashlight",
       "summary": "Flash on call &amp; SMS, flash notification for all apps, shake flashlight &amp; SOS.",
-      "icon": "https://play-lh.googleusercontent.com/IaQYnW4d_GuYtdNd8voazNyl8w3dPPjadDUBY56Mq9WBZQiSEsCshevPuEKzJZOjJxb2WMaPLNRtIqhjgAXloQ",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphakMV8fcVVdjWRA8Om_gxgFzgGLHqbwiNZFtgu-_j51A3P8wNcvBD13No35fmrPKtxGgEq7wAlfGQsDD-eHd5-QXU_uklU",
       "url": "https://play.google.com/store/apps/details?id=com.setubandhTech.shaketorch",
       "score": null,
       "ratings": null,
-      "installs": 631,
+      "installs": 654,
       "installsText": "500+",
       "genre": "Tools",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY9R4jPCTVaYEanm7qQnvThA0SUfoQiVr-jCCJ5rg__ycFvupYXI_s1Zs5Wbj4OLpQvwdI7vGeCPTEaQpxAKvwxgCRNPw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbgPg96LjHeoE_y9iyJ431V45A6B_p80xbJBa8w7qeWCZ43agtpqYYFOhyd63okD0guuOeiMBE2StsR0ZQ2WJZVdHjtvwEV",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbpejJE4ZvSuqaMvJn5kCor_lWbKzQXPVXGnACYRFJSpym2KddOV_1YfEKO6s1I6TtTm914B_fqBM2lBwGE6dT7-13HVfXl",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaOIeRfhXLENgL7qYfmcSZZQWl71C3yOw1whQNY7LghcTtTfApjXd0ublx2VyAeFENKE6hJl8Vh4wN-vBT8rr4yiLYyPfs",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbWaZHfaVMvUekwlcbcRGx_rxXZr0w8QSq73_I3arBH7X2ur0oHGfDxqZBp89CAfElqJhs1gD-k3Ct0H4hAW38a3IT1xA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbXmQd314vOUY6uCiSytx2r7Jz5I3oWh0Z1xyzC86DxpJb5NaWSWhHuWE7KNfnguYUB3hHjniL5vL6FU2kF8Hl8W_DbMzSY"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZzI8ATOkocbjJYFDTyQu_XAUmLhEZbUaRT1Krp2g8ZPhmq7SMu2uT0Gt2rmzAFoAj3d7-3-OPJzFTSEVilZIDIs6g59IU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYcqdoWw5VoO3m4eSmnRKSc7U6jKiz3DM9ejCtLigLRFYepEBSyfivluGgKUtJf-x_Srw02m7DuzLmhVWQ354aw9U87rg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY2MkspibLhDXppDw-THQqYVgZxR-tlvwlGl7bFV5OK2QP35eKChM3qG_Ngg86O8dXTJhIz2LBdue1epVgblbDrUSlyWM8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZKOLDtiUOsLIhrGJR3M2RgrOXNkk2RpOM7XZMRu1dzHeUasclfKB4ycdsqRkTD8hnSmiN0maMsWbiy1uQGbfHWvCF-Hg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbeGVOhFSgFjQCwnM7OZpX4Ywb5RELDb31TS0XPN68cpKLedtqXE0y0htlb4n0RFHcXFTQiAJLBe7B8XHdea5zrhCauyVA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaEN9zexNlEFlFUBx3HB_QRXCYWKSBZTvlV-KKP2JzfiR5UqCI8WrRKGuIjCq5u6ZAXQPbv2zW65sHD1nEBbSWjGQFzRw"
       ],
       "released": "Oct 29, 2026",
-      "updated": 1798080162000,
+      "updated": 1798600954000,
       "free": true
     },
     {
@@ -174,8 +174,8 @@
       "icon": "https://play-lh.googleusercontent.com/H-ZE98ir6DXSjiYzz2xRUQP3paIf8Kcb9WyUyApHQs25og-9-4BFJ3BfQC0Z1vc79RghiGfKTLlqIdXTH0DW",
       "url": "https://play.google.com/store/apps/details?id=com.gpsmapcameralite.geotagphotolocation",
       "score": 4.3,
-      "ratings": 4645,
-      "installs": 1295264,
+      "ratings": 4646,
+      "installs": 1295625,
       "installsText": "1,000,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
@@ -199,7 +199,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hourlychime.easytimereminder",
       "score": 3.3,
       "ratings": 2457,
-      "installs": 152406,
+      "installs": 152425,
       "installsText": "100,000+",
       "genre": "Productivity",
       "screenshots": [
@@ -223,7 +223,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fieldsurveyingwithtimestamp.gpsmapcamera",
       "score": 4.2,
       "ratings": 417,
-      "installs": 111461,
+      "installs": 111473,
       "installsText": "100,000+",
       "genre": "Photography",
       "screenshots": [
@@ -247,7 +247,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.compass.digitalcompass.gpsdirection",
       "score": 3.7,
       "ratings": 280,
-      "installs": 57696,
+      "installs": 57712,
       "installsText": "50,000+",
       "genre": "Maps & Navigation",
       "screenshots": [
